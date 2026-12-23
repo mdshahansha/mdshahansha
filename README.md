@@ -84,7 +84,7 @@ I write up what I learn — RCAs, system design breakdowns, and "what → why �
 **Cloud & DevOps** &nbsp;
 ![Docker](https://img.shields.io/badge/Docker-1F2328?style=flat-square&logo=docker&logoColor=2496ED)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2328?style=flat-square&logo=kubernetes&logoColor=326CE5)
-![AWS](https://img.shields.io/badge/AWS-1F2328?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-1F2328?style=flat-square )
 
 **Streaming & Observability** &nbsp;
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-1F2328?style=flat-square&logo=apachekafka&logoColor=white)
