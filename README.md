@@ -23,7 +23,7 @@
 
 - **APIs at scale** — 100+ production REST endpoints across auth, payments, real-time data & LLM features.
 - **Security** — JWT, OAuth 2.0, RBAC, rate limiting, token lifecycle management.
-- **GenAI** — OpenAI / Anthropic / Gemini APIs, prompt engineering, embeddings, LLM integration.
+- **GenAI** — OpenAI / Anthropic / Gemini APIs, prompt engineering, embeddings, LLM integration
 - **Performance** — Redis caching (~60% latency cuts), code splitting, memoization.
 
 ## System design in practice
