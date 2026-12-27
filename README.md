@@ -17,7 +17,7 @@
 
 </div>
 
-> I build production REST APIs, event-driven backends, and LLM-powered features — and I document the journey so others can level up too. This profile doubles as a **personalized Open Source Playbook**
+> I build production REST APIs, event-driven backends, and LLM-powered features — and I document the journey so others can level up too. This profile doubles as a **personalized Open Source Playbook**.
 
 ## What I build
 
