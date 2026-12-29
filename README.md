@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi 👋, I'm Mohammad Shahansha</h1>
+<h1>Hi 👋, I'm M. Shahansha</h1>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=560&height=40&repeat=false&lines=Full-Stack+%26+Backend+Engineer;API+Architecture+%C2%B7+Event-Driven+Backends;GenAI+%26+LLM+Integration">
